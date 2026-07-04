@@ -1,0 +1,12 @@
+Module 0 — Engineering Mindset (Current)
+
+Goal: Learn how backend engineers think before writing code.
+
+Topics:
+
+How the Internet works
+Client and Server
+Request and Response
+Backend responsibilities
+Thinking in flows instead of code
+
